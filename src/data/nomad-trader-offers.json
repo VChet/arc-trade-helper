@@ -1,11 +1,11 @@
 [
   {
-    "itemId": "game-cosmetic-n2118959779",
-    "title": "2.6 Backpack Charm: Lemons",
+    "itemId": "game-cosmetic-n168599984",
+    "title": "2.7 Backpack Charm: Soda Can",
     "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/4a91f232e73e7e3791f4aa065a3d33ab6fc094e745249cafb380c6125045fcf6.png",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/a2b35252dc03f95483cfccd36bee5676e30af87ea13abcce9ba0e2adce8d359f.png",
     "price": 90000,
-    "expires": "2026-11-24T13:00:00+00:00"
+    "expires": "2026-12-01T13:00:00+00:00"
   },
   {
     "itemId": "raider-tokens",
@@ -13,15 +13,23 @@
     "rarity": "Common",
     "icon": "https://static.metaforge.app/arc-raiders/icons/raider-tokens.webp",
     "price": 150000,
-    "expires": "2026-11-24T13:00:00+00:00"
+    "expires": "2026-12-01T13:00:00+00:00"
   },
   {
-    "itemId": "deadline",
-    "title": "Deadline",
+    "itemId": "horizontal-grip",
+    "title": "2.7 Horizontal Grip",
     "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/8af3c45402fe1d383e6eeb175d17b566b7622c0488543f3dccc8479724307410.png",
-    "price": 30000,
-    "expires": "2026-11-24T13:00:00+00:00"
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/2739ccfc9d37bb54f76e7ec96d78b812be6fe59c2b29fd72e6399871599566dc.png",
+    "price": 25000,
+    "expires": "2026-12-01T13:00:00+00:00"
+  },
+  {
+    "itemId": "arc-data-module",
+    "title": "ARC Data Module",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/502a7c9ce44016c013f4835c0566ae62fdb1ad8bd983f8e972caf9d7848b507a.png",
+    "price": 15000,
+    "expires": "2026-12-01T13:00:00+00:00"
   },
   {
     "itemId": "hullcracker-ii",
@@ -29,14 +37,14 @@
     "rarity": "Epic",
     "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5ce13cda08706c8280e8357967706a5f89a550bf2e228e1922e6f8a6d311a8a0.png",
     "price": 30000,
-    "expires": "2026-11-24T13:00:00+00:00"
+    "expires": "2026-12-01T13:00:00+00:00"
   },
   {
-    "itemId": "aphelion-rifle",
-    "title": "Aphelion",
-    "rarity": "Legendary",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/c1c59f3cf0cd556bd66aeacc32db364e8db92fc8da6986f5f4fd60c1a3476ec2.png",
-    "price": 50000,
-    "expires": "2026-11-24T13:00:00+00:00"
+    "itemId": "wolfpack",
+    "title": "Wolfpack",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5049f52ab01f27e18bc938a171317b4ee69173612968aa43b914e90665b2a275.png",
+    "price": 30000,
+    "expires": "2026-12-01T13:00:00+00:00"
   }
 ]

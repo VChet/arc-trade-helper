@@ -1,9 +1,9 @@
 {
-  "game-cosmetic-n2118959779": {
-    "id": "game-cosmetic-n2118959779",
-    "name": "Lemons (Backpack Charm)",
+  "game-cosmetic-n168599984": {
+    "id": "game-cosmetic-n168599984",
+    "name": "Soda Can (Backpack Charm)",
     "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/4a91f232e73e7e3791f4aa065a3d33ab6fc094e745249cafb380c6125045fcf6.png",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/a2b35252dc03f95483cfccd36bee5676e30af87ea13abcce9ba0e2adce8d359f.png",
     "weight": 0,
     "stackSize": 0,
     "credValue": 0
@@ -35,14 +35,23 @@
     "stackSize": 5,
     "credValue": 2100
   },
-  "deadline": {
-    "id": "deadline",
-    "name": "Deadline",
+  "horizontal-grip": {
+    "id": "horizontal-grip",
+    "name": "Horizontal Grip",
     "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/8af3c45402fe1d383e6eeb175d17b566b7622c0488543f3dccc8479724307410.png",
-    "weight": 1,
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/2739ccfc9d37bb54f76e7ec96d78b812be6fe59c2b29fd72e6399871599566dc.png",
+    "weight": 0.5,
     "stackSize": 1,
-    "credValue": 6000
+    "credValue": 7000
+  },
+  "arc-data-module": {
+    "id": "arc-data-module",
+    "name": "ARC Data Module",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/502a7c9ce44016c013f4835c0566ae62fdb1ad8bd983f8e972caf9d7848b507a.png",
+    "weight": 0.5,
+    "stackSize": 3,
+    "credValue": 2000
   },
   "hullcracker-ii": {
     "id": "hullcracker-ii",
@@ -52,6 +61,15 @@
     "weight": 7,
     "stackSize": 1,
     "credValue": 13000
+  },
+  "wolfpack": {
+    "id": "wolfpack",
+    "name": "Wolfpack",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5049f52ab01f27e18bc938a171317b4ee69173612968aa43b914e90665b2a275.png",
+    "weight": 1,
+    "stackSize": 1,
+    "credValue": 6000
   },
   "assessor-matrix": {
     "id": "assessor-matrix",
@@ -124,15 +142,6 @@
     "weight": 0.5,
     "stackSize": 3,
     "credValue": 6000
-  },
-  "aphelion-rifle": {
-    "id": "aphelion-rifle",
-    "name": "Aphelion Rifle",
-    "rarity": "Legendary",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/c1c59f3cf0cd556bd66aeacc32db364e8db92fc8da6986f5f4fd60c1a3476ec2.png",
-    "weight": 10,
-    "stackSize": 1,
-    "credValue": 27500
   },
   "matriarch-reactor": {
     "id": "matriarch-reactor",
