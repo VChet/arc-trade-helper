@@ -2,7 +2,7 @@
   "name": "arc-trade-helper",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.25.1",
   "license": "AGPL-3.0-or-later",
   "engines": {
     "node": ">=24.22.2"
@@ -20,25 +20,25 @@
     "lint:all": "npm run lint:ts && npm run lint:js && npm run lint:css"
   },
   "dependencies": {
-    "@tabler/icons-vue": "^3.52.0",
+    "@tabler/icons-vue": "^3.54.0",
     "@vitejs/plugin-vue": "^6.0.11",
-    "@vueuse/core": "^15.0.0",
-    "vite": "^8.3.8",
+    "@vueuse/core": "^15.1.0",
+    "vite": "^8.4.0",
     "vue": "^3.5.46"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
     "@stylistic/stylelint-config": "^6.1.0",
     "@total-typescript/ts-reset": "^0.6.1",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
     "named-port": "^4.0.1",
     "postcss-html": "^2.0.1",
     "stylelint": "^18.1.0",
-    "stylelint-config-recess-order": "^7.10.1",
-    "stylelint-config-standard": "^41.0.0",
+    "stylelint-config-recess-order": "^7.10.2",
+    "stylelint-config-standard": "^41.1.0",
     "stylelint-declaration-block-no-ignored-properties": "^3.1.0",
-    "stylelint-order": "^8.1.3",
+    "stylelint-order": "^9.0.0",
     "stylelint-rem-over-px": "^2.0.1",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
