@@ -1,9 +1,9 @@
 {
-  "game-cosmetic-n168599984": {
-    "id": "game-cosmetic-n168599984",
-    "name": "Soda Can (Backpack Charm)",
+  "game-cosmetic-n1099728399": {
+    "id": "game-cosmetic-n1099728399",
+    "name": "Bucket (Backpack Attachment)",
     "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/a2b35252dc03f95483cfccd36bee5676e30af87ea13abcce9ba0e2adce8d359f.png",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/6686daa6303238ee9bc63c543515705eee404813226c0a2fe506f4784b0f1c79.png",
     "weight": 0,
     "stackSize": 0,
     "credValue": 0
@@ -35,23 +35,23 @@
     "stackSize": 5,
     "credValue": 2100
   },
-  "horizontal-grip": {
-    "id": "horizontal-grip",
-    "name": "Horizontal Grip",
+  "deadline": {
+    "id": "deadline",
+    "name": "Deadline",
     "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/2739ccfc9d37bb54f76e7ec96d78b812be6fe59c2b29fd72e6399871599566dc.png",
-    "weight": 0.5,
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/8af3c45402fe1d383e6eeb175d17b566b7622c0488543f3dccc8479724307410.png",
+    "weight": 1,
     "stackSize": 1,
-    "credValue": 7000
+    "credValue": 6000
   },
-  "arc-data-module": {
-    "id": "arc-data-module",
-    "name": "ARC Data Module",
+  "fossilized-lightning": {
+    "id": "fossilized-lightning",
+    "name": "Fossilized Lightning",
     "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/502a7c9ce44016c013f4835c0566ae62fdb1ad8bd983f8e972caf9d7848b507a.png",
-    "weight": 0.5,
-    "stackSize": 3,
-    "credValue": 2000
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/042ca30b6c7b7cbe0fddf9357018404aa6d7c7528b662c04a8c460dd3baabfbb.png",
+    "weight": 0.25,
+    "stackSize": 1,
+    "credValue": 4000
   },
   "hullcracker-ii": {
     "id": "hullcracker-ii",
@@ -61,15 +61,6 @@
     "weight": 7,
     "stackSize": 1,
     "credValue": 13000
-  },
-  "wolfpack": {
-    "id": "wolfpack",
-    "name": "Wolfpack",
-    "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5049f52ab01f27e18bc938a171317b4ee69173612968aa43b914e90665b2a275.png",
-    "weight": 1,
-    "stackSize": 1,
-    "credValue": 6000
   },
   "assessor-matrix": {
     "id": "assessor-matrix",
@@ -142,6 +133,15 @@
     "weight": 0.5,
     "stackSize": 3,
     "credValue": 6000
+  },
+  "kinetic-converter": {
+    "id": "kinetic-converter",
+    "name": "Kinetic Converter",
+    "rarity": "Legendary",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/f2890fd902a9650a9327e4f2c6ff5bbdc3b5b9ea81b6266b936a3fed52ce9fc7.png",
+    "weight": 0.75,
+    "stackSize": 1,
+    "credValue": 7000
   },
   "matriarch-reactor": {
     "id": "matriarch-reactor",
