@@ -20,7 +20,6 @@ export const ITEM_IDS = [
   ...ARC_PART_IDS,
   SEEDS_ID,
   TOKENS_ID,
-  "frigate-inductor",
   "showstopper"
 ] as const satisfies readonly Item["id"][];
 
