@@ -72,12 +72,15 @@ const recommendedPrice = ref<RecommendedPrice>({ price: null, metrics: null, con
 const recommendedPriceTooltip = computed<HTMLAttributes["title"]>(() => {
   const { metrics } = recommendedPrice.value;
   if (!metrics) return undefined;
-  return [
+  const lines = [
     `Trades: ${metrics.tradeCount}`,
     `Batch trades (${TRADE_CONFIG.batchQuantity}+): ${metrics.batchTradeCount}`,
-    `Latest trade: ${formatHoursAndMinutes(metrics.latestTrade)} ago`,
-    `Spread: ${formatNumber(metrics.spread * 100)}%`
-  ].join("\n");
+    `Latest trade: ${formatHoursAndMinutes(metrics.latestTrade)} ago`
+  ];
+  if (metrics.minPrice !== metrics.maxPrice) {
+    lines.push(`Spread: ${formatNumber(metrics.minPrice)} ⇄ ${formatNumber(metrics.maxPrice)}`);
+  }
+  return lines.join("\n");
 });
 const highlight = computed<boolean>(() => {
   if (!price.value || !recommendedPrice.value.price) return false;

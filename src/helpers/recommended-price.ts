@@ -7,7 +7,8 @@ interface Metrics {
   batchTradeCount: number
   /** value in ms */
   latestTrade: number
-  spread: number
+  minPrice: number
+  maxPrice: number
 }
 export interface RecommendedPrice {
   price: number | null
@@ -112,7 +113,8 @@ export function calculateRecommendedPrice(trades: MetaForgeLiveTrade[]): Recomme
       tradeCount: prices.length,
       batchTradeCount,
       latestTrade,
-      spread: relativeSpread
+      minPrice: firstQuartile,
+      maxPrice: thirdQuartile
     },
     confidence: getConfidence(totalWeight, batchTradeCount, latestTrade, relativeSpread)
   };
