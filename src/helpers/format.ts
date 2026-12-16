@@ -72,23 +72,15 @@ export function formatTraderOffer(payload: MetaForgeTraderOffer): NomadTraderOff
   const needsArcParts = payload.accepted_items.some((item) => ARC_PART_IDS.includes(item.id));
   if (!needsArcParts) return null;
 
-  if (payload.item) {
-    return {
-      itemId: payload.item.id,
-      title: payload.offer_title,
-      rarity: payload.item.rarity ?? "Common",
-      icon: payload.item.icon,
-      price: payload.coin_cost,
-      expires: payload.offer_end
-    };
-  }
+  const isToken = payload.offer_title.includes("Raider Tokens");
+  const itemData = payload.item ?? (isToken ? getItemData(TOKENS_ID) : null);
+  if (!itemData) return null;
 
-  const { id: itemId, rarity, icon } = getItemData(TOKENS_ID);
   return {
-    itemId,
+    itemId: itemData.id,
     title: payload.offer_title,
-    rarity,
-    icon,
+    rarity: itemData.rarity ?? "Common",
+    icon: itemData.icon,
     price: payload.coin_cost,
     expires: payload.offer_end
   };

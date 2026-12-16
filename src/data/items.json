@@ -17,6 +17,15 @@
     "stackSize": 0,
     "credValue": 0
   },
+  "game-cosmetic-n1079473934": {
+    "id": "game-cosmetic-n1079473934",
+    "name": "Snowglobe (Backpack Charm)",
+    "rarity": "Common",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/6a8fb190a63cd4d87c239367eae0b9e5bf40cacd8594fdd5e00547f081ab8f6d.png",
+    "weight": 0,
+    "stackSize": 0,
+    "credValue": 0
+  },
   "assorted-seeds": {
     "id": "assorted-seeds",
     "name": "Assorted Seeds",

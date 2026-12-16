@@ -9,19 +9,19 @@
   },
   {
     "itemId": "raider-tokens",
-    "title": "Hiking Backpack (Blue Orange)",
-    "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/icons/raider-tokens.webp",
-    "price": 20000,
-    "expires": "2026-12-22T13:00:00+00:00"
-  },
-  {
-    "itemId": "raider-tokens",
     "title": "Raider Tokens x25",
     "rarity": "Common",
     "icon": "https://static.metaforge.app/arc-raiders/icons/raider-tokens.webp",
     "price": 150000,
     "expires": "2026-12-22T13:00:00+00:00"
+  },
+  {
+    "itemId": "game-cosmetic-n1079473934",
+    "title": "XMAS Day 03 - Backpack Charm: Snowglobe",
+    "rarity": "Common",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/6a8fb190a63cd4d87c239367eae0b9e5bf40cacd8594fdd5e00547f081ab8f6d.png",
+    "price": 0,
+    "expires": "2026-12-17T13:00:00+00:00"
   },
   {
     "itemId": "deadline",
