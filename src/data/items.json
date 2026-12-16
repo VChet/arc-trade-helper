@@ -1,12 +1,12 @@
 {
-  "game-cosmetic-n47092790": {
-    "id": "game-cosmetic-n47092790",
-    "name": "Memorialist (Backpack)",
+  "hairpin-iv": {
+    "id": "hairpin-iv",
+    "name": "Hairpin IV",
     "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/90546235e93bc526a0b2fddb11382c9ec736e21e7a7fb220f046b3caec90237d.png",
-    "weight": 0,
-    "stackSize": 0,
-    "credValue": 0
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/7259afc7d41cfdd53629b8317fc19ee7da81a0c905ec362185f5a63806d78e21.png",
+    "weight": 3,
+    "stackSize": 1,
+    "credValue": 2900
   },
   "raider-tokens": {
     "id": "raider-tokens",
@@ -26,15 +26,6 @@
     "stackSize": 100,
     "credValue": 100
   },
-  "stiletto-ii": {
-    "id": "stiletto-ii",
-    "name": "Stiletto II",
-    "rarity": "Uncommon",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
-    "weight": 6,
-    "stackSize": 1,
-    "credValue": 6000
-  },
   "showstopper": {
     "id": "showstopper",
     "name": "Showstopper",
@@ -44,6 +35,15 @@
     "stackSize": 5,
     "credValue": 2100
   },
+  "deadline": {
+    "id": "deadline",
+    "name": "Deadline",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/8af3c45402fe1d383e6eeb175d17b566b7622c0488543f3dccc8479724307410.png",
+    "weight": 1,
+    "stackSize": 1,
+    "credValue": 6000
+  },
   "hullcracker-ii": {
     "id": "hullcracker-ii",
     "name": "Hullcracker II",
@@ -52,24 +52,6 @@
     "weight": 7,
     "stackSize": 1,
     "credValue": 13000
-  },
-  "silencer-iii": {
-    "id": "silencer-iii",
-    "name": "Silencer III",
-    "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5f484dd445b1b1a444522a5b4754d8f7f230d4408dca72f480c9468682859b9d.png",
-    "weight": 0.75,
-    "stackSize": 1,
-    "credValue": 7000
-  },
-  "wolfpack": {
-    "id": "wolfpack",
-    "name": "Wolfpack",
-    "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5049f52ab01f27e18bc938a171317b4ee69173612968aa43b914e90665b2a275.png",
-    "weight": 1,
-    "stackSize": 1,
-    "credValue": 6000
   },
   "assessor-matrix": {
     "id": "assessor-matrix",
