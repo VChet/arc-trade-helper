@@ -1,13 +1,4 @@
 {
-  "hairpin-iv": {
-    "id": "hairpin-iv",
-    "name": "Hairpin IV",
-    "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/7259afc7d41cfdd53629b8317fc19ee7da81a0c905ec362185f5a63806d78e21.png",
-    "weight": 3,
-    "stackSize": 1,
-    "credValue": 2900
-  },
   "raider-tokens": {
     "id": "raider-tokens",
     "name": "Raider Tokens",
@@ -17,11 +8,11 @@
     "stackSize": 0,
     "credValue": 0
   },
-  "game-cosmetic-n1079473934": {
-    "id": "game-cosmetic-n1079473934",
-    "name": "Snowglobe (Backpack Charm)",
+  "game-cosmetic-n820135418": {
+    "id": "game-cosmetic-n820135418",
+    "name": "Space Wrench (Raider Tool)",
     "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/6a8fb190a63cd4d87c239367eae0b9e5bf40cacd8594fdd5e00547f081ab8f6d.png",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/0a9db17dbe5f8d0daeeebadea58783420618d63b901c61c934de79bdd5293205.png",
     "weight": 0,
     "stackSize": 0,
     "credValue": 0
@@ -35,6 +26,24 @@
     "stackSize": 100,
     "credValue": 100
   },
+  "stiletto-iv": {
+    "id": "stiletto-iv",
+    "name": "Stiletto IV",
+    "rarity": "Uncommon",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
+    "weight": 6,
+    "stackSize": 1,
+    "credValue": 11000
+  },
+  "buried-city-hospital-key": {
+    "id": "buried-city-hospital-key",
+    "name": "Buried City Hospital Key",
+    "rarity": "Rare",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/587e43ae3fc2a3889252f83db9913c37edacf93dcad014debf06f58d30169d74.png",
+    "weight": 0.25,
+    "stackSize": 1,
+    "credValue": 100
+  },
   "showstopper": {
     "id": "showstopper",
     "name": "Showstopper",
@@ -44,15 +53,6 @@
     "stackSize": 5,
     "credValue": 2100
   },
-  "deadline": {
-    "id": "deadline",
-    "name": "Deadline",
-    "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/8af3c45402fe1d383e6eeb175d17b566b7622c0488543f3dccc8479724307410.png",
-    "weight": 1,
-    "stackSize": 1,
-    "credValue": 6000
-  },
   "hullcracker-ii": {
     "id": "hullcracker-ii",
     "name": "Hullcracker II",
@@ -61,6 +61,15 @@
     "weight": 7,
     "stackSize": 1,
     "credValue": 13000
+  },
+  "wolfpack": {
+    "id": "wolfpack",
+    "name": "Wolfpack",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5049f52ab01f27e18bc938a171317b4ee69173612968aa43b914e90665b2a275.png",
+    "weight": 1,
+    "stackSize": 1,
+    "credValue": 6000
   },
   "assessor-matrix": {
     "id": "assessor-matrix",
@@ -133,6 +142,15 @@
     "weight": 0.5,
     "stackSize": 3,
     "credValue": 6000
+  },
+  "acoustic-guitar": {
+    "id": "acoustic-guitar",
+    "name": "Acoustic Guitar",
+    "rarity": "Legendary",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/d9c60835c6d1d5f982988a666035a351d4c88621881909d11ad532e488726332.png",
+    "weight": 1,
+    "stackSize": 1,
+    "credValue": 7000
   },
   "matriarch-reactor": {
     "id": "matriarch-reactor",

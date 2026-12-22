@@ -1,35 +1,35 @@
 [
   {
-    "itemId": "hairpin-iv",
-    "title": "Hairpin IV",
-    "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/7259afc7d41cfdd53629b8317fc19ee7da81a0c905ec362185f5a63806d78e21.png",
-    "price": 6000,
-    "expires": "2026-12-22T13:00:00+00:00"
-  },
-  {
     "itemId": "raider-tokens",
     "title": "Raider Tokens x25",
     "rarity": "Common",
     "icon": "https://static.metaforge.app/arc-raiders/icons/raider-tokens.webp",
     "price": 150000,
-    "expires": "2026-12-22T13:00:00+00:00"
+    "expires": "2026-12-29T13:00:00+00:00"
   },
   {
-    "itemId": "game-cosmetic-n1079473934",
-    "title": "XMAS Day 03 - Backpack Charm: Snowglobe",
+    "itemId": "game-cosmetic-n820135418",
+    "title": "Raider Tool: Space Wrench",
     "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/6a8fb190a63cd4d87c239367eae0b9e5bf40cacd8594fdd5e00547f081ab8f6d.png",
-    "price": 0,
-    "expires": "2026-12-17T13:00:00+00:00"
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/0a9db17dbe5f8d0daeeebadea58783420618d63b901c61c934de79bdd5293205.png",
+    "price": 50000,
+    "expires": "2026-12-29T13:00:00+00:00"
   },
   {
-    "itemId": "deadline",
-    "title": "Deadline",
-    "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/8af3c45402fe1d383e6eeb175d17b566b7622c0488543f3dccc8479724307410.png",
-    "price": 30000,
-    "expires": "2026-12-22T13:00:00+00:00"
+    "itemId": "stiletto-iv",
+    "title": "Stiletto IV",
+    "rarity": "Uncommon",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
+    "price": 15000,
+    "expires": "2026-12-29T13:00:00+00:00"
+  },
+  {
+    "itemId": "buried-city-hospital-key",
+    "title": "Buried City Hospital Key",
+    "rarity": "Rare",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/587e43ae3fc2a3889252f83db9913c37edacf93dcad014debf06f58d30169d74.png",
+    "price": 10000,
+    "expires": "2026-12-29T13:00:00+00:00"
   },
   {
     "itemId": "hullcracker-ii",
@@ -37,6 +37,22 @@
     "rarity": "Epic",
     "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5ce13cda08706c8280e8357967706a5f89a550bf2e228e1922e6f8a6d311a8a0.png",
     "price": 30000,
-    "expires": "2026-12-22T13:00:00+00:00"
+    "expires": "2026-12-29T13:00:00+00:00"
+  },
+  {
+    "itemId": "wolfpack",
+    "title": "Wolfpack",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5049f52ab01f27e18bc938a171317b4ee69173612968aa43b914e90665b2a275.png",
+    "price": 30000,
+    "expires": "2026-12-29T13:00:00+00:00"
+  },
+  {
+    "itemId": "acoustic-guitar",
+    "title": "Guitar",
+    "rarity": "Legendary",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/d9c60835c6d1d5f982988a666035a351d4c88621881909d11ad532e488726332.png",
+    "price": 15000,
+    "expires": "2026-12-29T13:00:00+00:00"
   }
 ]
