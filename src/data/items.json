@@ -1,18 +1,18 @@
 {
+  "game-cosmetic-2107249390": {
+    "id": "game-cosmetic-2107249390",
+    "name": "Gel Patches (Face Style)",
+    "rarity": "Common",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/f3650691698592f367c48daaa857209ccac49c35963c43ad2ee2207b206a414c.png",
+    "weight": 0,
+    "stackSize": 0,
+    "credValue": 0
+  },
   "raider-tokens": {
     "id": "raider-tokens",
     "name": "Raider Tokens",
     "rarity": "Common",
     "icon": "https://static.metaforge.app/arc-raiders/icons/raider-tokens.webp",
-    "weight": 0,
-    "stackSize": 0,
-    "credValue": 0
-  },
-  "game-cosmetic-n820135418": {
-    "id": "game-cosmetic-n820135418",
-    "name": "Space Wrench (Raider Tool)",
-    "rarity": "Common",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/0a9db17dbe5f8d0daeeebadea58783420618d63b901c61c934de79bdd5293205.png",
     "weight": 0,
     "stackSize": 0,
     "credValue": 0
@@ -26,24 +26,6 @@
     "stackSize": 100,
     "credValue": 100
   },
-  "stiletto-iv": {
-    "id": "stiletto-iv",
-    "name": "Stiletto IV",
-    "rarity": "Uncommon",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/0891b5311e82585b17e35964b36e500d9f877c504d242decc0b51132a1e6cde3.png",
-    "weight": 6,
-    "stackSize": 1,
-    "credValue": 11000
-  },
-  "buried-city-hospital-key": {
-    "id": "buried-city-hospital-key",
-    "name": "Buried City Hospital Key",
-    "rarity": "Rare",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/587e43ae3fc2a3889252f83db9913c37edacf93dcad014debf06f58d30169d74.png",
-    "weight": 0.25,
-    "stackSize": 1,
-    "credValue": 100
-  },
   "showstopper": {
     "id": "showstopper",
     "name": "Showstopper",
@@ -52,6 +34,15 @@
     "weight": 0.4,
     "stackSize": 5,
     "credValue": 2100
+  },
+  "deadline": {
+    "id": "deadline",
+    "name": "Deadline",
+    "rarity": "Epic",
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/8af3c45402fe1d383e6eeb175d17b566b7622c0488543f3dccc8479724307410.png",
+    "weight": 1,
+    "stackSize": 1,
+    "credValue": 6000
   },
   "hullcracker-ii": {
     "id": "hullcracker-ii",
@@ -62,14 +53,14 @@
     "stackSize": 1,
     "credValue": 13000
   },
-  "wolfpack": {
-    "id": "wolfpack",
-    "name": "Wolfpack",
+  "stencil-parts": {
+    "id": "stencil-parts",
+    "name": "Stencil Parts",
     "rarity": "Epic",
-    "icon": "https://static.metaforge.app/arc-raiders/preview/20260919/5049f52ab01f27e18bc938a171317b4ee69173612968aa43b914e90665b2a275.png",
-    "weight": 1,
-    "stackSize": 1,
-    "credValue": 6000
+    "icon": "https://static.metaforge.app/arc-raiders/preview/20261007/243909c9c78472cef368e1b5ec44573d8f9ca5f3f61dfad5c55618c468d1424e.png",
+    "weight": 0.1,
+    "stackSize": 500,
+    "credValue": 1
   },
   "assessor-matrix": {
     "id": "assessor-matrix",
